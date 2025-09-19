@@ -1,4 +1,4 @@
-;;; smart-dash.el --- Smart-Dash minor mode
+;;; smart-dash.el --- Smart-Dash minor mode. -*-lexical-binding: t-*-
 
 ;; Copyright (C) 2008-2010 Dennis Lambe Jr.
 
